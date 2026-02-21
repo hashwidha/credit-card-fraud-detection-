@@ -1,0 +1,25 @@
+# Dataset - too large for GitHub (150 MB)
+creditcard.csv
+
+# Trained model pickle
+hdc_model.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
